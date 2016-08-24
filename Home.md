@@ -2,8 +2,8 @@
 ========
 
 
-SRGX  is  about CDollar, Gdollar, CHDOLLAR  which  are  invented  in RGX  Technology.
-and  CDollar  is   invented  in C/c++.
+SRGX  is  about  Gdollar, CHDOLLAR  which  are  invented  in RGX  Technology.
+
 
 ABBREVATION  SRGX  is
 =====================
@@ -19,7 +19,6 @@ X -> Advanced
 SRGX  technology  and  Advantages
 ===========================================
 
-CDollar  is    focused  on  Datastructures , Research,software  design.
 
 
 GDollar  for Compiler  Design  and  datastructures.
