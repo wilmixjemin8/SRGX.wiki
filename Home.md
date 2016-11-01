@@ -2,30 +2,21 @@
 ========
 
 
-SRGX  is  about  CWEB, CHWEB  which  are  invented  in RGX  Technology.
+
+SRGX Section is about CWEB, CHWEB which are invented in RGX P.L.
 
 
-ABBREVATION  SRGX  is
+ABBREVATION SRGX is
 =====================
-
 
 S -> Standard
 
-R  -> Cloud technology
-G -> GRoup
-X -> Advanced
+R -> Remote webapplication G -> GRoup X -> Advanced
 
+SRGX Programming Languages and Advantages
 
-SRGX  technology  and  Advantages
-===========================================
+CWEB for Compiler Design and datastructures.
 
+CHWEB for Remote webapplication and OS design
 
-
-CWEB  for Compiler  Design  and  datastructures.
-
-
-
-
-CHWEB  for  cloud  computing  and  cloud  OS  design
-
-and  inventing  new  cloud  based  jas  technologies..
+and inventing new remote based JAS P.L..
