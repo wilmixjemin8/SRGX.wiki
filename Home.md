@@ -2,21 +2,27 @@
 ========
 
 
-
-SRGX Section is about CWEB, CHWEB which are invented in RGX P.L.
+SRGX Section contains  four  Programming Languages  they  are  CDollar,Gdollar ,CH$  Programming Languages and  RGX Programming Language.
 
 
 ABBREVATION SRGX is
-=====================
+===================
 
 S -> Standard
 
-R -> Remote webapplication G -> GRoup X -> Advanced
+R -> Remote  webapplication G -> GRoup X -> Advanced
 
-SRGX Programming Languages and Advantages
 
-CWEB for Compiler Design and datastructures.
+SRGX  Programming Languages 
+=============================
 
-CHWEB for Remote webapplication and OS design
 
-and inventing new remote based JAS P.L..
+a) CDollar Programming  Language
+
+b)  CDollar Programming  Language
+
+c) CHDollar Programming  Language
+
+d) JSTAR Programming  Language
+
+e)  RGX  Programming  Language
