@@ -25,7 +25,7 @@ SRGX 10 Programming Languages
 
 a) CDollar Programming  Language
 
-b)  CDollar Programming  Language
+b) GDollar Programming  Language
 
 c) CHDollar Programming  Language
 
@@ -37,7 +37,7 @@ f) JAVA1.0 Programming Language
 
 g) Jdk1.0 Programming Language
 
-h) NSLASHProgramming Language
+h) NSLASH Programming Language
 
 i) CSLASH Programming Language
 
@@ -61,7 +61,7 @@ SRGX  Programming Languages
 
 a) CDollar Programming  Language
 
-b) CDollar Programming  Language
+ b) GDollar Programming  Language
 
 c) CHDollar Programming  Language
 
